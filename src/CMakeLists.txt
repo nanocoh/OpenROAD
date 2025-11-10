@@ -284,11 +284,9 @@ add_subdirectory(pdn)
 add_subdirectory(dft)
 add_subdirectory(mpl)
 add_subdirectory(par)
-<<<<<<< HEAD
 add_subdirectory(najaIF)
-=======
 add_subdirectory(est)
->>>>>>> upstream/master
+
 
 ################################################################
 

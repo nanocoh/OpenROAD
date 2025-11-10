@@ -8429,8 +8429,12 @@ class dbModule : public dbObject
 
   dbBlock* getOwner();
 
-  dbSet<dbModInst> getChildren() const;
-  dbSet<dbModInst> getModInsts() const;
+  static void copy(dbModule* old_module,
+                   dbModule* new_module,
+                   dbModInst* new_mod_inst);
+
+  dbSet<dbModInst> getChildren();
+  dbSet<dbModInst> getModInsts();
   dbSet<dbModNet> getModNets();
   // Get the ports of a module (STA world uses ports, which contain members).
   dbSet<dbModBTerm> getPorts();
